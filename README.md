@@ -8,6 +8,10 @@ It shall NOT be edited by hand.
 [![Integration level](https://dash.yunohost.org/integration/ring-mqtt.svg)](https://dash.yunohost.org/appci/app/ring-mqtt) ![Working status](https://ci-apps.yunohost.org/ci/badges/ring-mqtt.status.svg) ![Maintenance status](https://ci-apps.yunohost.org/ci/badges/ring-mqtt.maintain.svg)  
 [![Install Ring-MQTT Bridge with YunoHost](https://install-app.yunohost.org/install-with-yunohost.svg)](https://install-app.yunohost.org/?app=ring-mqtt)
 
+[![YunoHost](https://img.shields.io/badge/YunoHost-%3E%3D%2011.0-3B3B3B?style=flat-square&logo=yunohost&logoColor=white)](https://yunohost.org/)
+[![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/jukefr/ring-mqtt_ynh/blob/master/LICENSE)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/cmoswipe)
+
 *[Lire ce readme en français.](./README_fr.md)*
 
 > *This package allows you to install Ring-MQTT Bridge quickly and simply on a YunoHost server.
