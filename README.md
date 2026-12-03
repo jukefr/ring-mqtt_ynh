@@ -34,7 +34,7 @@ See https://github.com/tsightler/ring-mqtt/wiki#supported-devices-and-features
 
 ## Disclaimers / important information
 
-After installing the first time you need to open tge web ui to configure your Ring API credentials.
+After installing the first time you need to open the web UI to configure your Ring API credentials.
 
 ```bash
 # Go to http://yunohost.local:55123 and login, settings are saved automatically
@@ -63,3 +63,7 @@ sudo yunohost app upgrade ring-mqtt -u https://github.com/YunoHost-Apps/ring-mqt
 ```
 
 **More info regarding app packaging:** <https://yunohost.org/packaging_apps>
+
+## License
+
+MIT. See [LICENSE](./LICENSE).
